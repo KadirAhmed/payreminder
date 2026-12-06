@@ -27,6 +27,9 @@
                 <data android:mimeType="text/csv" />
                 <data android:mimeType="text/comma-separated-values" />
                 <data android:mimeType="application/csv" />
+                <data android:scheme="content" />
+                <data android:scheme="file" />
+                
             </intent-filter>
             <intent-filter>
                 <action android:name="android.intent.action.SEND" />
@@ -35,6 +38,8 @@
                 <data android:mimeType="text/csv" />
                 <data android:mimeType="text/comma-separated-values" />
                 <data android:mimeType="application/csv" />
+               <data android:scheme="content" />
+               <data android:scheme="file" />
             </intent-filter>
         </activity>
 
